@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>personal profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mali&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="room-wrapper">
+        <img src="img/closet.png" class="room-bg">
+
+        <label for="modal-trigger" class="hotspot closet-item">
+            <div class="hover-modal">ประวัติส่วนตัว</div>
+        </label>
+    </div>
+
+    <input type="radio" id="close-modal" name="main-modal">
+    <input type="radio" id="modal-trigger" name="main-modal">
+
+    <input type="radio" id="sub1" name="sub-menu" checked>
+    <input type="radio" id="sub2" name="sub-menu">
+    <input type="radio" id="sub3" name="sub-menu">
+
+    <div class="big-modal-overlay">
+        <div class="big-modal">
+            <label for="close-modal" class="close-btn">&times;</label>
+            
+            <header class="modal-header">
+                <h1>ประวัติ</h1>
+            </header>
+
+            <div class="modal-body">
+                <aside class="sidebar">
+                    <label for="sub1" class="menu-button">ประวัติส่วนตัว</label>
+                    <label for="sub2" class="menu-button">ประวัติผู้ปกครอง</label>
+                    <label for="sub3" class="menu-button">ทักษะ</label>
+                </aside>
+
+                <main class="content-area">
+                    <div class="content-wrapper" id="content1">
+                        <div class="content-header">ประวัติส่วนตัว</div>
+                        <div class="content-text">
+                            ชื่อ: เกตน์สิรี ศรียันต์<br>
+                            ชื่อเล่น: เกตน์, ไอซ์<br>
+                            อายุ: 18<br>
+                            วันเกิด: 30 พฤษภาคม 2550<br>
+                            เชื้อชาติ-สัญชาติ: ไทย<br>
+                            ราศี: เมถุน<br>
+                            กรุ๊ปเลือด: o<br>
+                            mbti: istp<br>
+                            เบอร์โทรศัพท์: 0968241502
+                        </div>
+                    </div>
+
+                    <div class="content-wrapper" id="content2">
+                        <div class="content-header">ประวัติผู้ปกครอง</div>
+                        <div class="content-text">
+                            ชื่อบิดา: วิชัย ศรียันต์<br>
+                            ชื่อมารดา: ภิรมย์มณี ศรียันต์<br>
+                            เบอร์โทรศัพท์บิดา: 0658507321<br>
+                            เบอร์โทรศัพท์มารดา: 0829345299<br>
+                            ที่อยู่: ซอยศรีใน ถนนเทศบาล12 ตำบลปากน้ำ อำเภอเมือง จังหวัดสมุทรปราการ
+                        </div>
+                    </div>
+
+                    <div class="content-wrapper" id="content3">
+                        <div class="content-header">ทักษะ</div>
+                        <div class="content-text">
+                            วิชาที่ถนัด: วิชาภาษาอังกฤษ, วิชาคอมพิวเตอร์<br>
+                            วิชาที่ไม่ถนัด: วิชาชีววิทยา<br>
+                            งานอดิเรก: วาดรูป, ฟังเพลง, ดูยูทูป, ดูหนัง<br>
+                            ความสามารถพิเศษ: วาดรูป<br>
+                            ทักษะที่กำลังฝึกฝนอยู่: python, html, css, js, วาดรูป
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

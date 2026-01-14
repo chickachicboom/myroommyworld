@@ -1,0 +1,413 @@
+* {
+    font-family: 'Mali', cursive;
+    box-sizing: border-box;
+    text-transform: lowercase;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: white;
+}
+
+.room-wrapper {
+    position: relative;
+    display: inline-block;
+    line-height: 0;
+    z-index: 1;
+}
+
+.room-bg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hotspot {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0; 
+    bottom: 0;
+    background: transparent;
+    cursor: pointer;
+    text-decoration: none;
+    z-index: 5;
+}
+
+.modal {
+    position: absolute;
+    display: none;
+    border: .1em solid black;
+    background-color: white;
+    color: black;
+    padding: 1em;
+    pointer-events: none; 
+    white-space: nowrap;
+    z-index: 999; 
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+}
+
+.hotspot:hover .modal {
+    display: block;
+}
+
+.picture { clip-path: polygon( 64.38% 38.52%, 64.53% 32.78%, 68.59% 36.94%, 68.33% 42.87% ); }
+.picture .modal { top: 10%; left: 10%; }
+
+.closet { clip-path: polygon( 59.32% 40.65%, 59.06% 68.52%, 63.13% 72.04%, 63.33% 81.30%, 64.38% 81.48%, 67.50% 76.39%, 70.89% 72.69%, 70.52% 45.46%, 62.86% 37.96% ); }
+.closet .modal { top: 20%; left: 30%; }
+
+.shelf { clip-path: polygon( 31.09% 47.13%, 30.68% 46.30%, 31.09% 44.54%, 31.98% 44.91%, 32.29% 43.52%, 32.55% 41.48%, 32.03% 40.19%, 32.40% 37.31%, 33.39% 36.48%, 34.69% 34.81%, 35.73% 34.81%, 36.30% 35.74%, 36.93% 36.94%, 37.86% 36.85%, 38.39% 37.87%, 38.59% 38.89%, 39.17% 37.04%, 40.05% 37.04%, 40.99% 37.59%, 41.09% 38.89%, 41.15% 39.72%, 41.93% 40.37%, 42.55% 41.30%, 43.18% 42.69%, 43.70% 43.61%, 43.96% 45.00%, 43.70% 47.69%, 43.70% 49.81%, 44.06% 51.20%, 43.70% 53.15%, 41.98% 54.44%, 39.43% 56.76%, 35.99% 60.00%, 31.77% 56.30%, 31.82% 53.15%, 31.72% 49.44% ); }
+.shelf .modal { top: 15%; left: 50%; }
+
+.desk { clip-path: polygon( 47.50% 45.00%, 47.40% 46.85%, 47.66% 48.06%, 47.76% 50.28%, 48.39% 57.22%, 48.91% 57.87%, 50.31% 56.57%, 50.47% 57.87%, 51.56% 59.07%, 51.82% 62.13%, 51.98% 62.59%, 52.92% 63.70%, 54.84% 65.28%, 55.26% 65.28%, 55.83% 63.98%, 55.83% 61.67%, 56.20% 61.76%, 56.93% 62.41%, 57.50% 62.87%, 58.13% 63.06%, 58.02% 65.65%, 58.75% 66.57%, 59.27% 66.30%, 59.27% 54.17%, 59.32% 47.13%, 56.15% 43.33%, 55.52% 43.98%, 55.63% 44.72%, 55.05% 43.98%, 55.73% 42.13%, 56.15% 40.28%, 55.99% 38.43%, 55.05% 37.78%, 54.43% 37.41%, 54.27% 35.83%, 52.92% 35.93%, 51.77% 35.65%, 49.95% 40.09%, 49.48% 42.31% ); }
+.desk .modal { top: 40%; left: 20%; }
+
+.bag { clip-path: polygon( 49.69% 64.91%, 50.78% 65.37%, 51.77% 66.39%, 53.02% 67.87%, 53.96% 68.43%, 54.17% 71.20%, 55.26% 74.26%, 55.78% 72.69%, 55.83% 70.37%, 55.00% 68.52%, 54.64% 68.06%, 54.48% 66.67%, 53.65% 64.91%, 52.81% 63.61%, 51.98% 62.78%, 51.46% 62.87%, 50.94% 62.50%, 50.42% 62.69%, 49.95% 63.61% ); }
+.bag .modal { top: 60%; left: 15%; }
+
+.person { clip-path: polygon(47.24% 73.33%, 48.33% 75.28%, 49.27% 77.69%, 50.89% 77.22%, 50.63% 78.43%, 50.57% 79.91%, 51.51% 81.11%, 53.54% 82.41%, 54.69% 81.39%, 55.78% 81.30%, 56.77% 80.83%, 56.72% 78.80%, 56.51% 77.22%, 55.99% 75.83%, 55.10% 73.89%, 53.75% 70.74%, 53.23% 69.07%, 52.60% 67.59%, 51.35% 67.41%, 50.83% 68.33%, 50.05% 67.96%, 49.48% 67.96%, 48.23% 69.17%, 47.71% 70.56%); } 
+.person .modal { top: 30%; left: 70%; }
+
+input[name="home-modal"] {
+    display: none;
+}
+
+.contact-modal-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.3);
+    display: none; 
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    pointer-events: none; 
+}
+
+.contact-modal-box {
+    background: white;
+    border: .1em solid black;
+    padding: 2em;
+    position: relative;
+    max-width: 90%;
+}
+
+.contact-content {
+    line-height: 1.8;
+}
+
+.close-home-btn {
+    position: absolute;
+    top: -1.2em;
+    right: 0;
+    font-size: 2em;
+    cursor: pointer;
+    line-height: 1;
+}
+
+#contact-trigger:checked ~ .contact-modal-overlay {
+    display: flex;
+    pointer-events: auto; 
+}
+
+
+* {
+    font-family: 'Mali', cursive;
+    box-sizing: border-box;
+    text-transform: lowercase;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.room-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.room-bg {
+    max-width: 100%;
+    display: block;
+}
+
+.hotspot {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    cursor: pointer;
+}
+
+.hover-modal {
+    position: absolute;
+    display: none;
+    border: .1em solid black;
+    background-color: white;
+    color: black;
+    padding: 1em;
+    white-space: nowrap;
+    z-index: 10;
+}
+
+.hotspot:hover .hover-modal {
+    display: block;
+}
+
+.picture-item { clip-path: polygon(51.09% 15.74%, 62.24% 23.15%, 66.20% 35.19%, 67.45% 47.04%, 69.06% 57.50%, 71.15% 64.63%, 71.15% 81.76%, 69.53% 87.22%, 66.93% 87.78%, 66.51% 91.20%, 53.18% 95.19%, 40.16% 91.48%, 39.90% 84.63%, 36.30% 83.43%, 35.89% 63.52%, 37.50% 46.02%, 40.10% 28.98%, 43.85% 18.15%); } 
+.picture-item .hover-modal { top: 10%; left: 10%; }
+
+input[type="radio"] {
+    display: none;
+}
+
+.big-modal-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.3);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.big-modal {
+    width: 90vw; height: 90vh;
+    background: white;
+    border: .1em solid black;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.close-btn {
+    position: absolute;
+    top: -1.5em; right: 0;
+    font-size: 2em;
+    cursor: pointer;
+}
+
+.modal-header {
+    width: 100%; height: 5%;
+    border-bottom: .1em solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-header h1 {
+    font-size: 1.2em;
+    margin: 0;
+}
+
+.modal-body {
+    display: flex;
+    height: 95%;
+}
+
+.sidebar {
+    width: 25%;
+    height: 100%;
+    border-right: .1em solid black;
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.menu-button {
+    width: 100%;
+    padding: 1em;
+    border: .1em solid black;
+    background: white;
+    text-align: center;
+    cursor: pointer;
+}
+
+.content-area {
+    width: 75%;
+    height: 100%;
+    position: relative;
+}
+
+.content-wrapper {
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+
+.content-header {
+    width: 100%; height: 5%;
+    border-bottom: .1em solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.content-text {
+    width: 100%; height: 95%;
+    padding: 2em;
+    overflow-y: auto;
+    line-height: 1.6;
+}
+
+#modal-trigger:checked ~ .big-modal-overlay { display: flex; }
+
+#sub1:checked ~ .big-modal-overlay #content1,
+#sub2:checked ~ .big-modal-overlay #content2,
+#sub3:checked ~ .big-modal-overlay #content3,
+#sub4:checked ~ .big-modal-overlay #content4,
+#sub5:checked ~ .big-modal-overlay #content5,
+#sub6:checked ~ .big-modal-overlay #content6 {
+    display: block;
+}
+
+#sub1:checked ~ .big-modal-overlay label[for="sub1"],
+#sub2:checked ~ .big-modal-overlay label[for="sub2"],
+#sub3:checked ~ .big-modal-overlay label[for="sub3"],
+#sub4:checked ~ .big-modal-overlay label[for="sub4"],
+#sub5:checked ~ .big-modal-overlay label[for="sub5"],
+#sub6:checked ~ .big-modal-overlay label[for="sub6"] {
+    background: #000;
+    color: #fff;
+}
+
+
+
+.closet-item { clip-path: polygon(65.21% 27.13%, 75.73% 38.80%, 76.09% 76.02%, 65.73% 64.72%); }
+.closet-item .hover-modal { top: 20%; left: 30%; }
+
+#sub1:checked ~ .big-modal-overlay #content1,
+#sub2:checked ~ .big-modal-overlay #content2,
+#sub3:checked ~ .big-modal-overlay #content3 {
+    display: block;
+}
+
+#sub1:checked ~ .big-modal-overlay label[for="sub1"],
+#sub2:checked ~ .big-modal-overlay label[for="sub2"],
+#sub3:checked ~ .big-modal-overlay label[for="sub3"] {
+    background: #000;
+    color: #fff;
+}
+
+
+
+.book-p1 { clip-path: polygon(39.32% 45.00%, 40.42% 39.17%, 50.73% 39.26%, 51.15% 23.70%, 61.15% 23.98%, 61.98% 44.81%); } 
+.book-m1 { clip-path: polygon(33.80% 52.41%, 33.85% 78.43%, 47.86% 77.78%, 47.97% 52.78%); }
+.book-m4 { clip-path: polygon(71.30% 52.13%, 71.35% 77.41%, 48.75% 77.41%, 49.79% 67.50%, 58.96% 57.31%); }
+
+#trigger-p1:checked ~ #modal-p1,
+#trigger-m1:checked ~ #modal-m1,
+#trigger-m4:checked ~ #modal-m4 { display: flex; }
+
+#sub-p-1:checked ~ #modal-p1 #content-p1 { display: block; }
+#sub-p-2:checked ~ #modal-p1 #content-p2 { display: block; }
+
+#sub-m1-1:checked ~ #modal-m1 #content-m1-1 { display: block; }
+#sub-m1-2:checked ~ #modal-m1 #content-m1-2 { display: block; }
+
+#sub-m4-1:checked ~ #modal-m4 #content-m4-1 { display: block; }
+#sub-m4-2:checked ~ #modal-m4 #content-m4-2 { display: block; }
+
+#sub-p-1:checked ~ #modal-p1 label[for="sub-p-1"],
+#sub-p-2:checked ~ #modal-p1 label[for="sub-p-2"],
+#sub-m1-1:checked ~ #modal-m1 label[for="sub-m1-1"],
+#sub-m1-2:checked ~ #modal-m1 label[for="sub-m1-2"],
+#sub-m4-1:checked ~ #modal-m4 label[for="sub-m4-1"],
+#sub-m4-2:checked ~ #modal-m4 label[for="sub-m4-2"] {
+    background: #000;
+    color: #fff;
+}
+
+
+
+.desk-item { clip-path: polygon(929 473, 935 826, 1507 823, 1501 481); } 
+.desk-item .hover-modal { top: 40%; left: 20%; }
+
+#sub1:checked ~ .big-modal-overlay #content1,
+#sub2:checked ~ .big-modal-overlay #content2,
+#sub3:checked ~ .big-modal-overlay #content3,
+#sub4:checked ~ .big-modal-overlay #content4,
+#sub5:checked ~ .big-modal-overlay #content5,
+#sub6:checked ~ .big-modal-overlay #content6 {
+    display: block;
+}
+
+#sub1:checked ~ .big-modal-overlay label[for="sub1"],
+#sub2:checked ~ .big-modal-overlay label[for="sub2"],
+#sub3:checked ~ .big-modal-overlay label[for="sub3"],
+#sub4:checked ~ .big-modal-overlay label[for="sub4"],
+#sub5:checked ~ .big-modal-overlay label[for="sub5"],
+#sub6:checked ~ .big-modal-overlay label[for="sub6"] {
+    background: #000;
+    color: #fff;
+}
+
+
+
+.bag-com { clip-path: polygon(42.24% 44.91%, 38.02% 38.33%, 37.55% 32.50%, 39.11% 30.46%, 40.78% 25.56%, 45.47% 25.00%, 46.67% 25.28%, 50.78% 27.31%, 54.64% 24.63%, 59.53% 24.72%, 60.42% 26.85%, 61.93% 31.85%, 61.35% 35.65%, 60.21% 41.48%, 57.81% 45.00%, 53.75% 46.39%, 49.84% 45.74%, 47.19% 46.20%); } 
+.bag-acad { clip-path: polygon(40.16% 57.04%, 59.43% 57.22%, 59.32% 84.54%, 40.83% 83.89%); }
+.bag-soc { clip-path: polygon(39.84% 83.61%, 40.42% 59.81%, 37.71% 57.31%, 35.52% 67.96%, 33.65% 76.48%, 39.38% 83.80%, 60.16% 85.09%, 64.17% 80.46%, 63.65% 74.63%, 62.76% 71.57%, 63.02% 67.59%, 63.91% 61.02%, 63.23% 57.22%, 61.51% 57.50%, 59.58% 60.46%, 60.00% 84.17%, 59.95% 85.00%); }
+
+#trigger-com:checked ~ #modal-com,
+#trigger-acad:checked ~ #modal-acad,
+#trigger-soc:checked ~ #modal-soc { display: flex; }
+
+#com1:checked ~ #modal-com #content-com1,
+#com2:checked ~ #modal-com #content-com2,
+#com3:checked ~ #modal-com #content-com3,
+#com4:checked ~ #modal-com #content-com4,
+#com5:checked ~ #modal-com #content-com5 { display: block; }
+
+#acad1:checked ~ #modal-acad #content-acad1,
+#acad2:checked ~ #modal-acad #content-acad2,
+#acad3:checked ~ #modal-acad #content-acad3,
+#acad4:checked ~ #modal-acad #content-acad4,
+#acad5:checked ~ #modal-acad #content-acad5,
+#acad6:checked ~ #modal-acad #content-acad6,
+#acad7:checked ~ #modal-acad #content-acad7,
+#acad8:checked ~ #modal-acad #content-acad8 { display: block; }
+
+#soc1:checked ~ #modal-soc #content-soc1,
+#soc2:checked ~ #modal-soc #content-soc2,
+#soc3:checked ~ #modal-soc #content-soc3,
+#soc4:checked ~ #modal-soc #content-soc4,
+#soc5:checked ~ #modal-soc #content-soc5,
+#soc6:checked ~ #modal-soc #content-soc6,
+#soc7:checked ~ #modal-soc #content-soc7,
+#soc8:checked ~ #modal-soc #content-soc8 { display: block; }
+
+#com1:checked ~ #modal-com label[for="com1"], 
+#com2:checked ~ #modal-com label[for="com2"],
+#com3:checked ~ #modal-com label[for="com3"],
+#com4:checked ~ #modal-com label[for="com4"],
+#com5:checked ~ #modal-com label[for="com5"],
+#acad1:checked ~ #modal-acad label[for="acad1"],
+#acad2:checked ~ #modal-acad label[for="acad2"],
+#acad3:checked ~ #modal-acad label[for="acad3"],
+#acad4:checked ~ #modal-acad label[for="acad4"],
+#acad5:checked ~ #modal-acad label[for="acad5"],
+#acad6:checked ~ #modal-acad label[for="acad6"],
+#acad7:checked ~ #modal-acad label[for="acad7"],
+#acad8:checked ~ #modal-acad label[for="acad8"],
+#soc1:checked ~ #modal-soc label[for="soc1"],
+#soc2:checked ~ #modal-soc label[for="soc2"],
+#soc3:checked ~ #modal-soc label[for="soc3"],
+#soc4:checked ~ #modal-soc label[for="soc4"],
+#soc5:checked ~ #modal-soc label[for="soc5"],
+#soc6:checked ~ #modal-soc label[for="soc6"],
+#soc7:checked ~ #modal-soc label[for="soc7"],
+#soc8:checked ~ #modal-soc label[for="soc8"] {
+    background: #000;
+    color: #fff;
+}

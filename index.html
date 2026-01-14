@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my portfolio room</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mali&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="room-wrapper">
+        <img src="img/room.png" alt="my room" class="room-bg">
+
+        <a href="picture.html" class="hotspot picture">
+            <div class="modal">statement of purpose</div>
+        </a>
+
+        <a href="closet.html" class="hotspot closet">
+            <div class="modal">ประวัติส่วนตัว</div>
+        </a>
+
+        <a href="shelf.html" class="hotspot shelf">
+            <div class="modal">ประวัติการศึกษา</div>
+        </a>
+
+        <a href="desk.html" class="hotspot desk">
+            <div class="modal">ผลงาน</div>
+        </a>
+
+        <a href="bag.html" class="hotspot bag">
+            <div class="modal">กิจกรรม</div>
+        </a>
+
+        <label for="contact-trigger" class="hotspot person">
+            <div class="modal">ติดต่อ</div>
+        </label>
+    </div>
+
+    <input type="radio" id="contact-trigger" name="home-modal">
+    <input type="radio" id="close-home-modal" name="home-modal">
+
+    <div class="contact-modal-overlay">
+        <div class="contact-modal-box">
+            <label for="close-home-modal" class="close-home-btn">&times;</label>
+            <div class="contact-content">
+                เบอร์โทรศัพท์: 0968241502<br>
+                email: ketsireesreeyan@gmail.com<br>
+                ig: chickachicboom<br>
+                github: chickachicboom
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

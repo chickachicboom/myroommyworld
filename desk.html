@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mali&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="room-wrapper">
+        <img src="img/desk.png" class="room-bg">
+
+        <label for="modal-trigger" class="hotspot desk-item">
+            <div class="hover-modal">ผลงาน</div>
+        </label>
+    </div>
+
+    <input type="radio" id="close-modal" name="main-modal">
+    <input type="radio" id="modal-trigger" name="main-modal">
+
+    <input type="radio" id="sub1" name="sub-menu" checked>
+    <input type="radio" id="sub2" name="sub-menu">
+    <input type="radio" id="sub3" name="sub-menu">
+    <input type="radio" id="sub4" name="sub-menu">
+    <input type="radio" id="sub5" name="sub-menu">
+    <input type="radio" id="sub6" name="sub-menu">
+
+    <div class="big-modal-overlay">
+        <div class="big-modal">
+            <label for="close-modal" class="close-btn">&times;</label>
+            
+            <header class="modal-header">
+                <h1>ผลงาน</h1>
+            </header>
+
+            <div class="modal-body">
+                <aside class="sidebar">
+                    <label for="sub1" class="menu-button">bookshelf</label>
+                    <label for="sub2" class="menu-button">my room, my world</label>
+                    <label for="sub3" class="menu-button">plantpal</label>
+                    <label for="sub4" class="menu-button">polymala</label>
+                    <label for="sub5" class="menu-button">เขียวปี๋ผจญภัย</label>
+                    <label for="sub6" class="menu-button">homemade</label>
+                </aside>
+
+                <main class="content-area">
+                    <div class="content-wrapper" id="content1">
+                        <div class="content-header">bookshelf</div>
+                        <div class="content-text">
+                            ชั้นหนังสือเล็กๆ ที่ลองทำขึ้นมาเพราะรู้สึกว่าแต่ละวิชามันควรถูกอ่านไม่เหมือนกัน เลยออกแบบให้หนังสือแยกเป็นรายวิชา<br><br>
+                            ตอนยังไม่แตะ ทุกอย่างจะขาวดำ<br>
+                            แต่พอเอาเมาส์ไปวาง สีของวิชานั้นจะค่อยๆ โผล่ขึ้นมา<br><br>
+                            ข้างในเป็นหนังสือว่างๆ ที่เขียนแผนอ่านเองได้<br>
+                            ตอนนี้ยังเป็น todo ธรรมดา แต่ตั้งใจจะพัฒนาให้เลือกวิธีอ่านได้ เช่น ท่องศัพท์ ทำโจทย์ หรือจดสรุป<br><br>
+                            อันนี้เป็นทั้งโปรเจกต์ช่วยเด็กมัธยมและเป็นต้นแบบแนวคิดของเว็บพอร์ตโฟลิโอตัวเอง
+                        </div>
+                    </div>
+
+                    <div class="content-wrapper" id="content2">
+                        <div class="content-header">my room, my world</div>
+                        <div class="content-text">
+                            พอร์ตเว็บที่อยากให้เหมือนการพาเดินดูห้องของตัวเอง<br>
+                            ทุกอย่างในห้องกดได้ แต่ไม่อยากทำให้ซับซ้อน เลยเลือกใช้รูปแบบเดียวกันทั้งหมด เป็นโมดอลสี่เหลี่ยมเรียบๆ<br><br>
+                            ห้องนี้เลยไม่ใช่แค่ที่โชว์ผลงาน แต่เป็นพื้นที่ที่รวมตัวตน ความสนใจ และวิธีคิดของเราเอาไว้ในที่เดียว
+                        </div>
+                    </div>
+
+                    <div class="content-wrapper" id="content3">
+                        <div class="content-header">plantpal</div>
+                        <div class="content-text">
+                            ไอเดียนี้เริ่มจากคำถามง่ายๆ ว่าถ้าอยากเพิ่มพื้นที่สีเขียว แต่ไม่มีเวลา จะเริ่มยังไงดี<br>
+                            เลยลองเปลี่ยน “ต้นไม้” ให้กลายเป็น “คน” นิสัย ลักษณะ และการตอบสนอง อิงมาจากธรรมชาติของต้นไม้จริงๆ<br><br>
+                            เว็บนี้เลยถูกออกแบบให้เหมือนโซเชียลเดท<br>
+                            เลือกต้นไม้ที่เหมาะกับตัวเอง เรียนรู้การดูแลผ่านแชท และมีคู่มือปฐมพยาบาลต้นไม้<br><br>
+                            ถ้าได้พัฒนาต่อ อยากให้มีการติดตามการดูแลต้นไม้จริงๆ เพื่อจะได้ช่วยบันทึกการดูแลต้นไม้ของผู้ใช้จริงๆด้วย
+                        </div>
+                    </div>
+
+                    <div class="content-wrapper" id="content4">
+                        <div class="content-header">polymala</div>
+                        <div class="content-text">
+                            โปรแกรมเล็กๆ ที่เขียนขึ้นมาเพื่อช่วยเรียนพอลิเมอร์<br>
+                            โดยเปรียบมันเป็นหม่าล่าเสียบไม้ เพราะรู้สึกว่าถ้าเรื่องยากดูสนุกขึ้น มันจะเข้าใจง่ายขึ้นจริงๆ<br><br>
+                            มีทั้งเนื้อหา แบบฝึก และไฟล์ดาต้าที่แก้ไขเองได้ เผื่อเอาไปเพิ่มเรื่องอื่นมาทบทวน<br><br>
+                            ถึงหน้าตาจะยังเป็นแค่หน้าจอดำ แต่ในอนาคตอยากพัฒนาให้กลายเป็นแอป เพื่อให้การเรียนไม่หยุดอยู่แค่ในห้องเรียน
+                        </div>
+                    </div>
+
+                    <div class="content-wrapper" id="content5">
+                        <div class="content-header">เขียวปี๋ผจญภัย</div>
+                        <div class="content-text">
+                            เกมที่สร้างขึ้นมาเพื่อช่วยเด็ก ม.3 จำศัพท์อังกฤษ<br>
+                            โดยไม่ใช้โค้ด แต่ได้ออกแบบระบบการเล่นเองทั้งหมด<br><br>
+                            ผู้เล่นจะเป็นน้องเขี๋ยวปี๋ ที่ต้องเก็บตัวอักษรเรียงตามลำดับให้ครบเป็นคำศัพท์ พร้อมหลบศัตรูและอุปสรรค<br><br>
+                            กราฟิกเกมมาจากแหล่งฟรี แต่ก็มีออกแบบออปเจกต์อื่นๆ เอง<br><br>
+                            ถ้ามีโอกาสพัฒนาไปทางสายเกม อยากลองสร้างกราฟิกเองทั้งหมด และทำให้เกมเข้าถึงคนได้หลากหลายกว่านักเรียนกลุ่มเดียว
+                        </div>
+                    </div>
+
+                    <div class="content-wrapper" id="content6">
+                        <div class="content-header">homemade</div>
+                        <div class="content-text">
+                            เว็บแรกที่ลองทำแบบไม่ใช้โค้ด<br><br>
+                            จากปัญหาของคนรอบตัวที่อยากทำอาหาร แต่การปรับสัดส่วนสูตรมันยุ่งยาก เว็บนี้เลยช่วยคำนวณสูตรเบเกอรี่ให้ใหม่อัตโนมัติ และรวบรวมข้อมูลเบื้องหลังของขนมแต่ละชนิด<br>
+                            เหมือนเว็บแฟนดอมเล็กๆ<br><br>
+                            ถ้าได้พัฒนาต่อ อยากให้เว็บคำนวณขั้นตอนการทำตามวัตถุดิบที่เปลี่ยนไปได้ด้วย เพื่อให้การทำอาหารง่ายขึ้นจริงๆ
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>activities</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mali&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="room-wrapper">
+        <img src="img/bag.png" class="room-bg">
+
+        <label for="trigger-com" class="hotspot bag-com">
+            <div class="hover-modal">กิจกรรมคอม</div>
+        </label>
+
+        <label for="trigger-acad" class="hotspot bag-acad">
+            <div class="hover-modal">กิจกรรมวิชาการ</div>
+        </label>
+
+        <label for="trigger-soc" class="hotspot bag-soc">
+            <div class="hover-modal">กิจกรรมสังคม</div>
+        </label>
+    </div>
+
+    <input type="radio" id="close-modal" name="main-modal">
+    <input type="radio" id="trigger-com" name="main-modal">
+    <input type="radio" id="trigger-acad" name="main-modal">
+    <input type="radio" id="trigger-soc" name="main-modal">
+
+    <input type="radio" id="com1" name="sub-com" checked>
+    <input type="radio" id="com2" name="sub-com">
+    <input type="radio" id="com3" name="sub-com">
+    <input type="radio" id="com4" name="sub-com">
+    <input type="radio" id="com5" name="sub-com">
+
+    <input type="radio" id="acad1" name="sub-acad" checked>
+    <input type="radio" id="acad2" name="sub-acad">
+    <input type="radio" id="acad3" name="sub-acad">
+    <input type="radio" id="acad4" name="sub-acad">
+    <input type="radio" id="acad5" name="sub-acad">
+    <input type="radio" id="acad6" name="sub-acad">
+    <input type="radio" id="acad7" name="sub-acad">
+    <input type="radio" id="acad8" name="sub-acad">
+
+    <input type="radio" id="soc1" name="sub-soc" checked>
+    <input type="radio" id="soc2" name="sub-soc">
+    <input type="radio" id="soc3" name="sub-soc">
+    <input type="radio" id="soc4" name="sub-soc">
+    <input type="radio" id="soc5" name="sub-soc">
+    <input type="radio" id="soc6" name="sub-soc">
+    <input type="radio" id="soc7" name="sub-soc">
+    <input type="radio" id="soc8" name="sub-soc">
+
+    <div class="big-modal-overlay" id="modal-com">
+        <div class="big-modal">
+            <label for="close-modal" class="close-btn">&times;</label>
+            <header class="modal-header"><h1>กิจกรรมคอม</h1></header>
+            <div class="modal-body">
+                <aside class="sidebar">
+                    <label for="com1" class="menu-button">คอร์สไพธอน</label>
+                    <label for="com2" class="menu-button">คอร์สสู้เส้นทางวิศวะคอม</label>
+                    <label for="com3" class="menu-button">ค่ายคอม</label>
+                    <label for="com4" class="menu-button">เวิร์กช็อปคอม</label>
+                    <label for="com5" class="menu-button">ติวคณิตเชิงคอม</label>
+                </aside>
+                <main class="content-area">
+                    <div class="content-wrapper" id="content-com1"><div class="content-header">คอร์สไพธอน</div><div class="content-text">เราเริ่มเรียนภาษาไพธอนจากคอร์สของ angela yu<br><br>ตอนนี้เรียนมาถึงระดับ intermediate ถึงจะยังไปไม่ไกลมาก แต่ก็พอเอามาทำโปรเจกต์เล็กๆ ของตัวเองได้<br><br>สิ่งที่คอร์สนี้ช่วยเรามากที่สุด คือการสอนให้เอาความรู้ที่เรียน ไปต่อยอดเป็นผลงานจริง และเราก็ยังเรียนรู้อยู่เรื่อยๆ ไม่ได้หยุดแค่ในคอร์ส</div></div>
+                    <div class="content-wrapper" id="content-com2"><div class="content-header">คอร์สสู้เส้นทางวิศวะคอม</div><div class="content-text">เรียนรู้การทำงานพื้นฐานของคอมพิวเตอร์ ตั้งแต่โครงสร้าง ไปจนถึงการเขียนโปรแกรม<br><br>ได้รู้จักภาษาซีและแอสเซมบลี พร้อมทั้งลองเขียนโปรแกรมและทำโจทย์จริง<br><br>พี่ผู้สอนคอยตอบคำถามตลอด ทำให้เราเข้าใจสิ่งที่เคยคิดว่ายาก แบบค่อยเป็นค่อยไป</div></div>
+                    <div class="content-wrapper" id="content-com3"><div class="content-header">ค่ายคอม</div><div class="content-text">ได้มีโอกาสเข้าค่ายคอม และเจอพี่ๆ ที่ทำงานในสายนี้จริงๆ พี่ๆ มาเล่าประสบการณ์การเรียนและการทำงาน ทำให้เราเห็นภาพเส้นทางสายคอมชัดขึ้น ได้ลองเขียนโปรแกรมภาษารูบี้ และทำโจทย์ร่วมกับเพื่อนที่สนใจเหมือนกัน<br><br>เป็นค่ายที่ทำให้เรารู้ว่าจะต้องเดินทางสายนี้ต่อยังไง</div></div>
+                    <div class="content-wrapper" id="content-com4"><div class="content-header">เวิร์กช็อปคอม</div><div class="content-text">ได้เข้าร่วมเวิร์กช็อปเล็กๆในงาน bu openhouse ทดลองทำเว็บไซต์ด้วย ai และได้ลองสร้างเว็บแบบ full-stack ที่นำ ai มาใช้งานร่วมกับระบบเว็บ<br><br>เป็นประสบการณ์ที่เปิดมุมมอง ว่าคอมพิวเตอร์ไม่ได้มีแค่โค้ด แต่เชื่อมโยงกับเทคโนโลยีอื่นๆ ได้อีกเยอะ แถมยังได้เห็นการเรียนคอมของมหาวิทยาลัยกรุงเทพด้วย</div></div>
+                    <div class="content-wrapper" id="content-com5"><div class="content-header">ติวคณิตเชิงคอม</div><div class="content-text">ได้เรียนคณิตเชิงคอมกับอาจารย์สายคอม ทำให้เราเข้าใจความสัมพันธ์ ระหว่างคณิตศาสตร์กับการทำงานของคอมพิวเตอร์ จากวิชาที่เคยมองว่าแยกกัน กลายเป็นภาพเดียวกันมากขึ้น</div></div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+    <div class="big-modal-overlay" id="modal-acad">
+        <div class="big-modal">
+            <label for="close-modal" class="close-btn">&times;</label>
+            <header class="modal-header"><h1>กิจกรรมวิชาการ</h1></header>
+            <div class="modal-body">
+                <aside class="sidebar">
+                    <label for="acad1" class="menu-button">ค่าย smte</label>
+                    <label for="acad2" class="menu-button">อบรมแล็บเคมี</label>
+                    <label for="acad3" class="menu-button">อบรมแล็บฟิสิกส์</label>
+                    <label for="acad4" class="menu-button">โครงงานวิทย์-คณิต</label>
+                    <label for="acad5" class="menu-button">ฟิสิกส์สัประยุทธ์</label>
+                    <label for="acad6" class="menu-button">ทัศนศึกษาโรงไฟฟ้า</label>
+                    <label for="acad7" class="menu-button">ทัศนศึกษาโรงงานเดลต้า</label>
+                    <label for="acad8" class="menu-button">สอวน.ดาราศาสตร์</label>
+                </aside>
+                <main class="content-area">
+                    <div class="content-wrapper" id="content-acad1"><div class="content-header">ค่าย smte</div><div class="content-text">ค่ายวิทย์คณิตที่ได้ไปปีละสองครั้ง ค้างแรมที่ต่างจังหวัด ได้ทำกิจกรรม stem และเข้าฐานที่บูรณาการวิทย์กับคณิต<br><br>ในบทบาทหัวหน้ากลุ่ม เราต้องดูแลเพื่อนและน้องๆ ทำงานเป็นทีม และช่วยกันให้งานสำเร็จ ยังได้ไปทัศนศึกษาตามแหล่งเรียนรู้ เช่น ท้องฟ้าจำลอง แล็บมหาวิทยาลัย และพิพิธภัณฑ์</div></div>
+                    <div class="content-wrapper" id="content-acad2"><div class="content-header">อบรมแล็บเคมี</div><div class="content-text">ได้ทำแล็บเคมีที่มหาลัยบูรพา เรียนรู้ทั้งเนื้อหาม.ปลายและเคมีในชีวิตประจำวัน มีโอกาสได้ทำของใช้ด้วยตัวเอง ได้ศึกษาระบบนิเวศทางทะเลผ่านการไปทะเลจริงๆและการดูสิ่งมีชีวิตจริงในอควาเรียม</div></div>
+                    <div class="content-wrapper" id="content-acad3"><div class="content-header">อบรมแล็บฟิสิกส์</div><div class="content-text">อบรมแล็บฟิสิกส์ที่มหาลัยลาดกระบัง เริ่มจากการเรียนทฤษฎี แล้วนำไปสร้างกิจกรรม stem ได้ทำงานเป็นทีม ระดมความคิด และสร้างสิ่งประดิษฐ์จากความรู้ที่เรียนมา</div></div>
+                    <div class="content-wrapper" id="content-acad4"><div class="content-header">โครงงานวิทย์-คณิต</div><div class="content-text">เราเรียนวิชาที่สอนให้คิดและแก้ปัญหาอย่างเป็นระบบ (โครงงานที่เราทำคือเกม “เขียวปี๋ผจญภัย”) ต้องอธิบายเหตุผลของการทำ ใช้แหล่งข้อมูลที่น่าเชื่อถือ มีการอ้างอิง และวัดผลชัดเจน<br><br>ได้ฝึกการนำเสนอ การตอบคำถามกรรมการ และอธิบายผลงานของตัวเองอย่างมีเหตุผล</div></div>
+                    <div class="content-wrapper" id="content-acad5"><div class="content-header">ฟิสิกส์สัประยุทธ์</div><div class="content-text">ทำงานเป็นทีมเล็กๆ เพื่อสร้างสิ่งประดิษฐ์และทดลองหลักการฟิสิกส์ ต้องทดลอง เก็บผล อธิบาย และนำเสนอ ในรอบแข่งกับโรงเรียนอื่น เราได้ทั้งนำเสนอผลงาน และซักค้านผลงานของทีมอื่น</div></div>
+                    <div class="content-wrapper" id="content-acad6"><div class="content-header">ทัศนศึกษาโรงไฟฟ้าพระนครใต้</div><div class="content-text">ได้เรียนรู้ระบบไฟฟ้าของประเทศไทย ตั้งแต่การผลิต การส่ง ไปจนถึงการใช้งาน ได้เห็นภาพรวมของวิศวกรรมไฟฟ้าและประวัติการใช้ไฟฟ้าในไทย</div></div>
+                    <div class="content-wrapper" id="content-acad7"><div class="content-header">ทัศนศึกษาโรงงานเดลต้า</div><div class="content-text">ได้เข้าไปดูขั้นตอนการผลิตอุปกรณ์อิเล็กทรอนิกส์จริงในโรงงาน เห็นไลน์การผลิตที่แบ่งงานเป็นสัดส่วนชัดเจนและการทำงานที่เป็นระบบ</div></div>
+                    <div class="content-wrapper" id="content-acad8"><div class="content-header">สอวน.ดาราศาสตร์</div><div class="content-text">ค่ายวิชาการเข้มข้นครึ่งเดือนที่ได้เรียนกับอาจารย์มหาวิทยาลัยโดยตรง เนื้อหาแน่นมาก ทั้งดาราศาสตร์ โลกและแร่ รวมถึงกิจกรรมดูดาวภาคสนาม</div></div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+    <div class="big-modal-overlay" id="modal-soc">
+        <div class="big-modal">
+            <label for="close-modal" class="close-btn">&times;</label>
+            <header class="modal-header"><h1>กิจกรรมสังคม</h1></header>
+            <div class="modal-body">
+                <aside class="sidebar">
+                    <label for="soc1" class="menu-button">ปฐมนิเทศ smte</label>
+                    <label for="soc2" class="menu-button">ปัจฉิม smte</label>
+                    <label for="soc3" class="menu-button">จัดซุ้มวันวิทย์</label>
+                    <label for="soc4" class="menu-button">จิตอาสาพัฒนาชุมชน</label>
+                    <label for="soc5" class="menu-button">จิตอาสานิทรรศการ</label>
+                    <label for="soc6" class="menu-button">จิตอาสาให้ความรู้เด็ก</label>
+                    <label for="soc7" class="menu-button">จิตอาสาโรงพยาบาล</label>
+                    <label for="soc8" class="menu-button">ออกแบบเสื้อค่าย</label>
+                </aside>
+                <main class="content-area">
+                    <div class="content-wrapper" id="content-soc1"><div class="content-header">ปฐมนิเทศ smte</div><div class="content-text">ร่วมจัดกิจกรรมปฐมนิเทศกับเพื่อนในห้อง ดูแลฐานกิจกรรมความรู้ พาน้องๆ ทำกิจกรรม สันทนาการ และสร้างบรรยากาศสนุกสนาน</div></div>
+                    <div class="content-wrapper" id="content-soc2"><div class="content-header">ปัจฉิม smte</div><div class="content-text">รับหน้าที่จัดสถานที่ร่วมกับเพื่อน ต้องวางแผนการจัดงาน สั่งอุปกรณ์ให้เหมาะสมกับงบประมาณ และออกแบบพื้นที่ให้ออกมาสวยงาม</div></div>
+                    <div class="content-wrapper" id="content-soc3"><div class="content-header">จัดซุ้มวันวิทย์</div><div class="content-text">ร่วมจัดซุ้มกิจกรรมวันวิทยาศาสตร์ ตั้งแต่จัดสถานที่ ทำของตกแต่ง ไปจนถึงดูแลเกมวิทยาศาสตร์</div></div>
+                    <div class="content-wrapper" id="content-soc4"><div class="content-header">จิตอาสาพัฒนาชุมชน</div><div class="content-text">ร่วมทำความสะอาดพื้นที่วัด ทั้งเก็บขยะ กวาดถูพื้นและล้างห้องน้ำ เป็นกิจกรรมง่ายๆ แต่ได้ช่วยดูแลพื้นที่ส่วนรวมของชุมชน</div></div>
+                    <div class="content-wrapper" id="content-soc5"><div class="content-header">จิตอาสานิทรรศการศึกษาต่อ</div><div class="content-text">อาสาช่วยงานนิทรรศการศึกษาต่อ โดยดูแลและแจกน้ำขนมให้กับผู้มาร่วมให้ข้อมูล</div></div>
+                    <div class="content-wrapper" id="content-soc6"><div class="content-header">จิตอาสาให้ความรู้เด็ก</div><div class="content-text">อาสาให้ความรู้ด้านดาราศาสตร์กับเด็กประถม ออกแบบกิจกรรมทดลอง และอธิบายเนื้อหาให้เด็กเข้าใจง่าย</div></div>
+                    <div class="content-wrapper" id="content-soc7"><div class="content-header">จิตอาสาโรงพยาบาล</div><div class="content-text">ทำกิจกรรมจิตอาสาในแผนกอายุรกรรมหญิง ช่วยพยาบาลดูแลผู้ป่วย ทำความสะอาดอุปกรณ์ และช่วยป้อนอาหาร ป้อนยาให้ผู้สูงอายุ</div></div>
+                    <div class="content-wrapper" id="content-soc8"><div class="content-header">ออกแบบเสื้อค่าย</div><div class="content-text">ได้ลองออกแบบเสื้อค่าย โดยรับผิดชอบการจัดสี และองค์ประกอบของเสื้อโปโล แม้จะไม่ได้ชนะ แต่ได้เรียนรู้การสื่อสารไอเดียผ่านงานออกแบบ</div></div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

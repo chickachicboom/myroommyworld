@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>education</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mali&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="room-wrapper">
+        <img src="img/shelf.png" class="room-bg">
+
+        <label for="trigger-p1" class="hotspot book-p1">
+            <div class="hover-modal">ชั้นประถม</div>
+        </label>
+
+        <label for="trigger-m1" class="hotspot book-m1">
+            <div class="hover-modal">ชั้นมัธยมต้น</div>
+        </label>
+
+        <label for="trigger-m4" class="hotspot book-m4">
+            <div class="hover-modal">ชั้นมัธยมปลาย</div>
+        </label>
+    </div>
+
+    <input type="radio" id="close-modal" name="main-modal">
+    <input type="radio" id="trigger-p1" name="main-modal">
+    <input type="radio" id="trigger-m1" name="main-modal">
+    <input type="radio" id="trigger-m4" name="main-modal">
+
+    <input type="radio" id="sub-p-1" name="sub-p" checked>
+    <input type="radio" id="sub-p-2" name="sub-p">
+    <input type="radio" id="sub-m1-1" name="sub-m1" checked>
+    <input type="radio" id="sub-m1-2" name="sub-m1">
+    <input type="radio" id="sub-m4-1" name="sub-m4" checked>
+    <input type="radio" id="sub-m4-2" name="sub-m4">
+
+    <div class="big-modal-overlay" id="modal-p1">
+        <div class="big-modal">
+            <label for="close-modal" class="close-btn">&times;</label>
+            <header class="modal-header"><h1>ชั้นประถม</h1></header>
+            <div class="modal-body">
+                <aside class="sidebar">
+                    <label for="sub-p-1" class="menu-button">โรงเรียน</label>
+                    <label for="sub-p-2" class="menu-button">เกรดเฉลี่ย</label>
+                </aside>
+                <main class="content-area">
+                    <div class="content-wrapper" id="content-p1">
+                        <div class="content-header">โรงเรียน</div>
+                        <div class="content-text">เฉลิมวิทยา</div>
+                    </div>
+                    <div class="content-wrapper" id="content-p2">
+                        <div class="content-header">เกรดเฉลี่ย</div>
+                        <div class="content-text">3.99</div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+    <div class="big-modal-overlay" id="modal-m1">
+        <div class="big-modal">
+            <label for="close-modal" class="close-btn">&times;</label>
+            <header class="modal-header"><h1>ชั้นมัธยมต้น</h1></header>
+            <div class="modal-body">
+                <aside class="sidebar">
+                    <label for="sub-m1-1" class="menu-button">โรงเรียน</label>
+                    <label for="sub-m1-2" class="menu-button">เกรดเฉลี่ย</label>
+                </aside>
+                <main class="content-area">
+                    <div class="content-wrapper" id="content-m1-1">
+                        <div class="content-header">โรงเรียน</div>
+                        <div class="content-text">สมุทรปราการ</div>
+                    </div>
+                    <div class="content-wrapper" id="content-m1-2">
+                        <div class="content-header">เกรดเฉลี่ย</div>
+                        <div class="content-text">3.98</div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+    <div class="big-modal-overlay" id="modal-m4">
+        <div class="big-modal">
+            <label for="close-modal" class="close-btn">&times;</label>
+            <header class="modal-header"><h1>ชั้นมัธยมปลาย</h1></header>
+            <div class="modal-body">
+                <aside class="sidebar">
+                    <label for="sub-m4-1" class="menu-button">โรงเรียน</label>
+                    <label for="sub-m4-2" class="menu-button">เกรดเฉลี่ย</label>
+                </aside>
+                <main class="content-area">
+                    <div class="content-wrapper" id="content-m4-1">
+                        <div class="content-header">โรงเรียน</div>
+                        <div class="content-text">สมุทรปราการ</div>
+                    </div>
+                    <div class="content-wrapper" id="content-m4-2">
+                        <div class="content-header">เกรดเฉลี่ย</div>
+                        <div class="content-text">
+                            เกรดเฉลี่ยรวม: 3.92<br>
+                            เกรดเฉลี่ยวิทย์: 3.85<br>
+                            เกรดเฉลี่ยคณิต: 3.94<br>
+                            เกรดเฉลี่ยอังกฤษ: 4.00<br>
+                            เกรดเฉลี่ยไทย: 4.00
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
